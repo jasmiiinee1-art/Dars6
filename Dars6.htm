@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>فلش کارت — دین و زندگی دوازدهم انسانی | درس ششم (سنت های خداوند در زندگی)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#fdfaf0;
+    --cream2:#f4ecd6;
+    --gold:#c9a227;
+    --gold-soft:#e6cf86;
+    --deep:#0b3b3a;
+    --deep2:#12504e;
+    --ink:#0d2b2b;
+  }
+  *{box-sizing:border-box;}
+  html,body{height:100%;}
+  body{
+    margin:0;
+    font-family:'Vazirmatn',Tahoma,sans-serif;
+    background:
+      radial-gradient(circle at 15% 0%, #17534f 0%, #0b3231 45%, #06201f 100%);
+    color:var(--ink);
+    padding:26px 16px 70px;
+    display:flex;
+    justify-content:center;
+    min-height:100vh;
+  }
+  .app{width:100%;max-width:820px;}
+
+  /* ---------- HEADER ---------- */
+  header.title{text-align:center;margin-bottom:26px;}
+  header.title h1{
+    margin:0 0 6px;
+    font-size:clamp(1.5rem,5vw,2.4rem);
+    font-weight:900;
+    color:#fbf6e6;
+    letter-spacing:.3px;
+    line-height:1.7;
+    text-shadow:0 3px 16px rgba(0,0,0,.55);
+  }
+  header.title h1 span{color:var(--gold-soft);}
+  .gold-line{
+    width:130px;height:3px;margin:14px auto 14px;
+    background:linear-gradient(90deg,transparent,var(--gold),transparent);
+    border-radius:3px;
+  }
+  .meta{
+    font-size:.95rem;
+    color:#e2d3a0;
+    line-height:2;
+    font-weight:500;
+  }
+  .meta b{color:#fff6dd;font-weight:700;}
+
+  /* ---------- MENU ---------- */
+  .menu{display:flex;flex-direction:column;gap:14px;margin-top:8px;}
+  .menu-btn{
+    width:100%;
+    display:flex;align-items:center;justify-content:space-between;gap:14px;
+    padding:17px 22px;
+    font-family:inherit;
+    font-size:1.06rem;
+    font-weight:700;
+    color:var(--deep);
+    text-align:right;
+    background:linear-gradient(135deg,#fffdf7 0%, #f3ead2 100%);
+    border:1px solid rgba(201,162,39,.55);
+    border-right:7px solid var(--gold);
+    border-radius:15px;
+    cursor:pointer;
+    box-shadow:0 8px 22px rgba(0,0,0,.30);
+    transition:transform .22s ease, box-shadow .22s ease, background .22s ease;
+  }
+  .menu-btn:hover{
+    transform:translateX(-7px);
+    box-shadow:0 12px 28px rgba(0,0,0,.42);
+    background:linear-gradient(135deg,#ffffff 0%, #f7eecf 100%);
+  }
+  .menu-btn:active{transform:translateX(-3px) scale(.995);}
+  .menu-btn .num{
+    flex:0 0 auto;
+    width:38px;height:38px;
+    display:flex;align-items:center;justify-content:center;
+    border-radius:50%;
+    background:var(--deep);
+    color:var(--gold-soft);
+    font-size:.95rem;font-weight:900;
+    box-shadow:inset 0 0 0 2px rgba(201,162,39,.55);
+  }
+  .menu-btn .label{flex:1;line-height:1.9;}
+  .menu-btn .count{
+    flex:0 0 auto;
+    font-size:.78rem;font-weight:700;
+    color:#5d5326;
+    background:rgba(201,162,39,.22);
+    border:1px solid rgba(201,162,39,.45);
+    border-radius:999px;
+    padding:4px 11px;
+    white-space:nowrap;
+  }
+  .menu-btn.review{
+    margin-top:16px;
+    background:linear-gradient(135deg,#0f4b49 0%, #0a3332 100%);
+    color:#fdf6e1;
+    border:1px solid var(--gold);
+    border-right:7px solid var(--gold);
+  }
+  .menu-btn.review:hover{background:linear-gradient(135deg,#145a57 0%, #0c3c3a 100%);}
+  .menu-btn.review .num{background:var(--gold);color:#0b3b3a;box-shadow:inset 0 0 0 2px rgba(255,255,255,.35);}
+  .menu-btn.review .count{color:#fdf6e1;background:rgba(201,162,39,.30);border-color:rgba(230,207,134,.6);}
+
+  /* ---------- CARD SCREEN ---------- */
+  .hidden{display:none !important;}
+
+  .topbar{
+    display:flex;align-items:center;justify-content:space-between;gap:12px;
+    margin-bottom:16px;
+    flex-wrap:wrap;
+  }
+  .back-btn{
+    font-family:inherit;font-size:.92rem;font-weight:700;
+    color:#fdf6e1;
+    background:rgba(255,255,255,.09);
+    border:1px solid rgba(230,207,134,.55);
+    border-radius:11px;
+    padding:10px 16px;
+    cursor:pointer;
+    transition:.2s;
+    backdrop-filter:blur(4px);
+  }
+  .back-btn:hover{background:rgba(230,207,134,.22);transform:translateY(-2px);}
+  .section-name{
+    font-size:.95rem;font-weight:700;color:var(--gold-soft);
+    text-align:left;flex:1;min-width:140px;
+    line-height:1.8;
+  }
+
+  .counter{
+    text-align:center;
+    color:#dccf9d;
+    font-size:.9rem;
+    font-weight:700;
+    margin-bottom:12px;
+    letter-spacing:.4px;
+  }
+
+  .flashcard{
+    perspective:1600px;
+    width:100%;
+    cursor:pointer;
+    outline:none;
+  }
+  .card-inner{
+    position:relative;
+    width:100%;
+    min-height:450px;
+    transform-style:preserve-3d;
+    transition:transform .65s cubic-bezier(.4,.15,.2,1);
+  }
+  .flashcard.flipped .card-inner{transform:rotateY(180deg);}
+
+  .card-face{
+    position:absolute;
+    inset:0;
+    backface-visibility:hidden;
+    -webkit-backface-visibility:hidden;
+    border-radius:20px;
+    padding:26px 24px 52px;
+    overflow-y:auto;
+    display:flex;
+    flex-direction:column;
+    box-shadow:0 18px 40px rgba(0,0,0,.40);
+  }
+  .card-front{
+    background:linear-gradient(160deg,#fffdf6 0%, #f5ecd6 100%);
+    border:2px solid rgba(201,162,39,.7);
+  }
+  .card-back{
+    background:linear-gradient(160deg,#11504d 0%, #082f2e 100%);
+    border:2px solid var(--gold);
+    color:#fdf6e1;
+    transform:rotateY(180deg);
+  }
+
+  .face-label{
+    align-self:flex-start;
+    font-size:.78rem;
+    font-weight:900;
+    letter-spacing:.5px;
+    padding:5px 14px;
+    border-radius:999px;
+    margin-bottom:16px;
+  }
+  .card-front .face-label{background:var(--deep);color:var(--gold-soft);}
+  .card-back .face-label{background:var(--gold);color:#0b3b3a;}
+
+  .card-tag{
+    align-self:flex-start;
+    font-size:.74rem;
+    font-weight:700;
+    color:#6d6231;
+    background:rgba(201,162,39,.18);
+    border:1px dashed rgba(201,162,39,.6);
+    border-radius:8px;
+    padding:4px 10px;
+    margin-bottom:12px;
+    display:none;
+  }
+  .card-tag.show{display:inline-block;}
+
+  .q-text{
+    margin:0;
+    font-size:1.10rem;
+    font-weight:700;
+    line-height:2.15;
+    color:var(--deep);
+    white-space:pre-line;
+  }
+  .a-text{
+    margin:0;
+    font-size:1.05rem;
+    font-weight:500;
+    line-height:2.2;
+    color:#fdf6e1;
+    white-space:pre-line;
+  }
+  .hint{
+    position:absolute;
+    bottom:16px;
+    right:24px;
+    left:24px;
+    text-align:center;
+    font-size:.78rem;
+    font-weight:500;
+    opacity:.75;
+  }
+  .card-front .hint{color:#7a6c33;}
+  .card-back .hint{color:#d8c78f;}
+
+  /* ---------- NAV ---------- */
+  .nav{
+    display:flex;
+    gap:14px;
+    margin-top:22px;
+  }
+  .nav-btn{
+    flex:1;
+    font-family:inherit;
+    font-size:1rem;
+    font-weight:700;
+    padding:15px 10px;
+    border-radius:14px;
+    cursor:pointer;
+    transition:.22s;
+    background:linear-gradient(135deg,#fffdf7,#f0e6c9);
+    color:var(--deep);
+    border:1px solid rgba(201,162,39,.6);
+    box-shadow:0 8px 20px rgba(0,0,0,.28);
+  }
+  .nav-btn:hover:not(:disabled){transform:translateY(-3px);box-shadow:0 12px 26px rgba(0,0,0,.38);}
+  .nav-btn:disabled{opacity:.35;cursor:not-allowed;box-shadow:none;}
+
+  @media (max-width:520px){
+    body{padding:18px 12px 50px;}
+    .card-inner{min-height:510px;}
+    .card-face{padding:20px 18px 50px;}
+    .q-text{font-size:1rem;line-height:2.05;}
+    .a-text{font-size:.96rem;line-height:2.1;}
+    .menu-btn{font-size:.96rem;padding:15px 16px;}
+    .menu-btn .num{width:34px;height:34px;font-size:.85rem;}
+  }
+</style>
+</head>
+<body>
+<div class="app">
+
+  <!-- ======= عنوان ======= -->
+  <header class="title">
+    <h1>درس ششم دینی دوازدهم انسانی <span>(سنت های خداوند در زندگی)</span></h1>
+    <div class="gold-line"></div>
+    <div class="meta">
+      تنظیم‌کننده: <b>یاسمین ساجدی</b> &nbsp;|&nbsp; استان لرستان &nbsp;|&nbsp; سرگروه شهر دورود
+    </div>
+  </header>
+
+  <!-- ======= منوی بخش‌ها ======= -->
+  <main id="menuScreen">
+    <div class="menu" id="menuBox"></div>
+  </main>
+
+  <!-- ======= صفحه کارت ======= -->
+  <section id="cardScreen" class="hidden">
+    <div class="topbar">
+      <button class="back-btn" id="backBtn">⟵ بازگشت به منو</button>
+      <div class="section-name" id="sectionName"></div>
+    </div>
+
+    <div class="counter" id="counter"></div>
+
+    <div class="flashcard" id="flashcard" tabindex="0" role="button" aria-label="کارت سؤال و پاسخ">
+      <div class="card-inner">
+        <div class="card-face card-front">
+          <span class="face-label">سؤال</span>
+          <span class="card-tag" id="cardTag"></span>
+          <p class="q-text" id="qText"></p>
+          <span class="hint">برای دیدن پاسخ، روی کارت کلیک کنید</span>
+        </div>
+        <div class="card-face card-back">
+          <span class="face-label">پاسخ</span>
+          <p class="a-text" id="aText"></p>
+          <span class="hint">برای بازگشت به سؤال، کلیک کنید</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="nav">
+      <button class="nav-btn" id="prevBtn">→ سؤال قبلی</button>
+      <button class="nav-btn" id="nextBtn">سؤال بعدی ←</button>
+    </div>
+  </section>
+
+</div>
+
+<script>
+/* ============ داده‌ها — تمام سؤال و جواب‌های فایل ورد، بدون حذف و خلاصه‌سازی ============ */
+const SECTIONS = [
+  {
+    title: 'بخش ۱ — تدبیر در آیات قرآن و حدیث',
+    cards: [
+      {
+        q: 'الف) آیه‌ی «ذَٰلِكَ بِمَا قَدَّمَتْ يَدَاكَ وَأَنَّ اللَّهَ لَيْسَ بِظَلَّامٍ لِّلْعَبِيدِ» به کدام یک از نشانه‌های اختیار اشاره دارد؟',
+        a: 'مسئولیت‌پذیری'
+      },
+      {
+        q: 'ب) با توجه به آیه‌ی شریفه «... مَنْ آمَنَ بِاللَّهِ وَالْيَوْمِ الْآخِرِ وَعَمِلَ صَالِحًا فَلَهُمْ أَجْرُهُمْ عِنْدَ رَبِّهِمْ وَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ» دو اصل اساسی اعتقادی که دو معیار تمدن اسلامی نیز به حساب می‌آیند را نام ببرید.',
+        a: 'توحید و معاد'
+      },
+      {
+        q: 'ج) روایت «مَنْ يَمُوتُ بِالذُّنُوبِ أَكْثَرُ مِمَّنْ يَمُوتُ بِالْآجَالِ وَمَنْ يَعِيشُ بِالْإِحْسَانِ أَكْثَرُ مِمَّنْ يَعِيشُ بِالْأَعْمَارِ» به کدام یک از سنت‌های حاکم بر زندگی بشر اشاره دارد؟',
+        a: 'سنت تأثیر اعمال انسان بر زندگی او'
+      }
+    ]
+  },
+  {
+    title: 'بخش ۲ — درستی یا نادرستی گزاره‌ها',
+    cards: [
+      {
+        q: 'الف) شناخت قوانین حاکم بر زندگی انسان‌ها، موجب نگرش صحیح نسبت به همه حوادث زندگی می‌شود.\n(درست یا نادرست؟)',
+        a: 'درست'
+      },
+      {
+        q: 'ب) آمرزش گناهان با توبه و پذیرش عبادات اندک، نمونه‌هایی از سنت امداد عام الهی است.\n(درست یا نادرست؟)',
+        a: 'نادرست'
+      },
+      {
+        q: 'ج) امتحانات الهی تنها مختص به لحظات سرنوشت‌ساز و استثنایی زندگی است.\n(درست یا نادرست؟)',
+        a: 'نادرست'
+      }
+    ]
+  },
+  {
+    title: 'بخش ۳ — پاسخ کوتاه دهید',
+    cards: [
+      {
+        q: 'الف) مطابق تعالیم دینی «افزایش عمر در اثر صله رحم» به کدام سنت الهی اشاره دارد؟',
+        a: 'تأثیر اعمال انسان در زندگی'
+      },
+      {
+        q: 'ب) مطابق سنت ابتلا، انسان در چه شرایط و موقعیتی قرار می‌گیرد؟',
+        a: 'در شرایط و موقعیتی که انسان، صفات درونی خود را بروز دهد و درستی یا نادرستی آن چه را که ادعا کرده مشخص سازد.'
+      },
+      {
+        q: 'ج) در اصطلاح دینی توفیق به چه معناست؟',
+        a: 'آسان نمودن راه'
+      },
+      {
+        q: 'د) خداوند با چه چیزهایی ما را می‌آزماید؟',
+        a: 'خدا با هر امر خیر یا شری ما را امتحان می‌کند.'
+      }
+    ]
+  },
+  {
+    title: 'بخش ۴ — درک مطلب',
+    cards: [
+      {
+        q: 'الف) مطابق خطبه حضرت زینب(س)، در برابر یزید که فرمود: «آیا گمان برده‌ای حال که جای جای زمین و آفاق آسمان را بر ما گرفتی و بستی... مایه خواری ما و کرامت توست؟» عملکرد و سرانجام یزید در آن زمان و رژیم صهیونیستی در این زمان مصداق کدام سنت الهی است؟',
+        a: 'سنت املا و استدراج'
+      },
+      {
+        q: 'ب) آیا فرصت دادن خداوند به آنها به نفعشان است؟ توضیح دهید.',
+        a: 'خیر؛ در حقیقت مهلت‌ها با اختیار و اراده خودشان و به صورت بلایی الهی جلوه‌گر می‌شود و با این جنایات بار گناهشان روز به روز سنگین‌تر می‌شود و به تدریج به هلاکت ابدی نزدیک‌تر می‌شوند.'
+      }
+    ]
+  },
+  {
+    title: 'بخش ۵ — تعریف اصطلاح',
+    cards: [
+      {
+        q: 'الف) توفیق الهی را در اصطلاح دینی تعریف کنید.',
+        a: 'توفیق به معنای آسان نمودن است. یعنی خداوند شرایط و اسباب را برای کسی که با نیت پاک، قدم در راه حق می‌گذارد و در این راه سعی و تلاش می‌کند چنان فراهم می‌سازد که وی بتواند آسان‌تر به مقصد برسد، این امداد خاص خدا، توفیق الهی نام دارد.'
+      }
+    ]
+  },
+  {
+    title: 'بخش ۶ — پاسخ کامل',
+    cards: [
+      {
+        q: 'الف) سنت ابتلا و امداد عام الهی را با ذکر یک مورد از وجوه اختلاف و یک مورد از وجوه اشتراک آن‌ها، با یکدیگر مقایسه کنید.',
+        a: 'وجه اشتراک این است که هر دو سنت هم شامل انسان‌های نیکوکار می‌شود هم افراد گناهکار و وجه اختلاف در این است که در سنت امداد عام فقط خیر و نعمت است اما در ابتلا هم خیر است هم شر.'
+      },
+      {
+        q: 'ب) تفاوت میان امتحان الهی و امتحان بشری را بنویسید.',
+        a: 'در امتحان بشری ما از حقیقت درون افراد بی‌خبر هستیم و می‌کوشیم تا از طریق امتحان کردن آنها به آگاهی لازم برسیم؛ ولی امتحان خداوند برای آگاه شدن از درون افراد نیست، بلکه برای رشد دادن و به ظهور رساندن استعدادها و نشان دادن تمایلات درونی افراد است.'
+      },
+      {
+        q: 'ج) وفور نعمت در چه صورتی نشان‌دهنده‌ی سنت املا و استدراج است؟',
+        a: 'در صورتی که انسان در دام گناه افتاده و این فرصت و نعمت‌ها را وسیله غوطه‌ور شدن در گناهان قرار دهد. در حقیقت، مهلت‌ها و نعمت‌ها، با اختیار و اراده خودشان به صورت بلایی الهی جلوه‌گر شده و باعث می‌شود که بار گناهان آنان هر روز سنگین و سنگین‌تر شود و به تدریج به هلاکت ابدی نزدیک‌تر می‌شوند.'
+      }
+    ]
+  }
+];
+
+/* ============ صدا ============ */
+let actx = null;
+function tone(freq, dur, type, vol, delay){
+  try{
+    if(!actx) actx = new (window.AudioContext || window.webkitAudioContext)();
+    if(actx.state === 'suspended') actx.resume();
+    const t0 = actx.currentTime + (delay || 0);
+    const o = actx.createOscillator();
+    const g = actx.createGain();
+    o.type = type || 'sine';
+    o.frequency.setValueAtTime(freq, t0);
+    g.gain.setValueAtTime(0.0001, t0);
+    g.gain.exponentialRampToValueAtTime(vol || 0.07, t0 + 0.012);
+    g.gain.exponentialRampToValueAtTime(0.0001, t0 + dur);
+    o.connect(g); g.connect(actx.destination);
+    o.start(t0); o.stop(t0 + dur + 0.02);
+  }catch(e){ /* بی‌صدا در صورت عدم پشتیبانی */ }
+}
+const sfx = {
+  menu:  () => tone(660, 0.09, 'sine', 0.07),
+  back:  () => tone(430, 0.11, 'sine', 0.07),
+  next:  () => { tone(720, 0.07, 'sine', 0.06); tone(900, 0.08, 'sine', 0.05, 0.07); },
+  prev:  () => { tone(560, 0.07, 'sine', 0.06); tone(440, 0.08, 'sine', 0.05, 0.07); },
+  flip:  () => { tone(520, 0.06, 'triangle', 0.06); tone(780, 0.09, 'triangle', 0.05, 0.06); }
+};
+
+/* ============ عناصر ============ */
+const menuBox     = document.getElementById('menuBox');
+const menuScreen  = document.getElementById('menuScreen');
+const cardScreen  = document.getElementById('cardScreen');
+const sectionName = document.getElementById('sectionName');
+const counter     = document.getElementById('counter');
+const flashcard   = document.getElementById('flashcard');
+const qText       = document.getElementById('qText');
+const aText       = document.getElementById('aText');
+const cardTag     = document.getElementById('cardTag');
+const prevBtn     = document.getElementById('prevBtn');
+const nextBtn     = document.getElementById('nextBtn');
+const backBtn     = document.getElementById('backBtn');
+
+/* ============ ساخت منو ============ */
+SECTIONS.forEach((sec, i) => {
+  const b = document.createElement('button');
+  b.className = 'menu-btn';
+  b.innerHTML =
+    '<span class="num">' + toFa(i + 1) + '</span>' +
+    '<span class="label">' + sec.title + '</span>' +
+    '<span class="count">' + toFa(sec.cards.length) + ' سؤال</span>';
+  b.addEventListener('click', () => {
+    sfx.menu();
+    openDeck(sec.cards, sec.title, false);
+  });
+  menuBox.appendChild(b);
+});
+
+/* دکمه مرور همه سؤالات (در انتهای دکمه‌ها) */
+const allCards = [];
+SECTIONS.forEach(sec => sec.cards.forEach(c => allCards.push({ q: c.q, a: c.a, tag: sec.title })));
+
+const reviewBtn = document.createElement('button');
+reviewBtn.className = 'menu-btn review';
+reviewBtn.innerHTML =
+  '<span class="num">★</span>' +
+  '<span class="label">مرور همه سؤالات</span>' +
+  '<span class="count">' + toFa(allCards.length) + ' سؤال</span>';
+reviewBtn.addEventListener('click', () => {
+  sfx.menu();
+  openDeck(allCards, 'مرور همه سؤالات', true);
+});
+menuBox.appendChild(reviewBtn);
+
+/* ============ منطق کارت ============ */
+let deck = [];
+let index = 0;
+let reviewMode = false;
+
+function openDeck(cards, title, isReview){
+  deck = cards;
+  index = 0;
+  reviewMode = !!isReview;
+  sectionName.textContent = title;
+  menuScreen.classList.add('hidden');
+  cardScreen.classList.remove('hidden');
+  render();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function render(){
+  const card = deck[index];
+  flashcard.classList.remove('flipped');
+  qText.textContent = card.q;
+  aText.textContent = card.a;
+
+  if(reviewMode && card.tag){
+    cardTag.textContent = card.tag;
+    cardTag.classList.add('show');
+  }else{
+    cardTag.textContent = '';
+    cardTag.classList.remove('show');
+  }
+
+  counter.textContent = 'سؤال ' + toFa(index + 1) + ' از ' + toFa(deck.length);
+  prevBtn.disabled = (index === 0);
+  nextBtn.disabled = (index === deck.length - 1);
+
+  document.querySelector('.card-front').scrollTop = 0;
+  document.querySelector('.card-back').scrollTop = 0;
+}
+
+function flipCard(){
+  sfx.flip();
+  flashcard.classList.toggle('flipped');
+}
+
+flashcard.addEventListener('click', flipCard);
+flashcard.addEventListener('keydown', e => {
+  if(e.key === ' ' || e.key === 'Enter'){ e.preventDefault(); flipCard(); }
+});
+
+prevBtn.addEventListener('click', () => {
+  if(index > 0){ sfx.prev(); index--; render(); }
+});
+
+nextBtn.addEventListener('click', () => {
+  if(index < deck.length - 1){ sfx.next(); index++; render(); }
+});
+
+backBtn.addEventListener('click', () => {
+  sfx.back();
+  cardScreen.classList.add('hidden');
+  menuScreen.classList.remove('hidden');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+
+/* کلیدهای جهت‌دار برای راحتی */
+document.addEventListener('keydown', e => {
+  if(cardScreen.classList.contains('hidden')) return;
+  if(e.key === 'ArrowLeft') { if(index < deck.length - 1){ sfx.next(); index++; render(); } }
+  if(e.key === 'ArrowRight'){ if(index > 0){ sfx.prev(); index--; render(); } }
+});
+
+/* اعداد فارسی */
+function toFa(n){
+  const fa = ['۰','۱','۲','۳','۴','۵','۶','۷','۸','۹'];
+  return String(n).replace(/\d/g, d => fa[+d]);
+}
+</script>
+</body>
+</html>
